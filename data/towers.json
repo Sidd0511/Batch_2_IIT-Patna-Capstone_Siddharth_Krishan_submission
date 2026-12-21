@@ -1,0 +1,271 @@
+{
+  "society": "Green Meadows Co-operative Housing Society",
+  "note": "Every floor in a tower has the same layout. Flat B-1204 = Tower B, floor 12, position 04.",
+  "towers": [
+    {
+      "tower": "A",
+      "flat_types": [
+        "Studio",
+        "1BHK"
+      ],
+      "floors": 16,
+      "flats_per_floor": 6,
+      "lifts": {
+        "passenger": 2,
+        "service": 1
+      },
+      "description": "Compact homes for singles and couples",
+      "layout": {
+        "01": {
+          "type": "1BHK",
+          "carpet_area_sqft": 480,
+          "built_up_area_sqft": 600,
+          "super_built_up_area_sqft": 750,
+          "balconies": 1,
+          "bathrooms": 1,
+          "facing": "East",
+          "view": "Garden",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "02": {
+          "type": "1BHK",
+          "carpet_area_sqft": 480,
+          "built_up_area_sqft": 600,
+          "super_built_up_area_sqft": 750,
+          "balconies": 1,
+          "bathrooms": 1,
+          "facing": "North-East",
+          "view": "Pool",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "03": {
+          "type": "Studio",
+          "carpet_area_sqft": 350,
+          "built_up_area_sqft": 440,
+          "super_built_up_area_sqft": 550,
+          "balconies": 1,
+          "bathrooms": 1,
+          "facing": "North",
+          "view": "Road",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "04": {
+          "type": "Studio",
+          "carpet_area_sqft": 350,
+          "built_up_area_sqft": 440,
+          "super_built_up_area_sqft": 550,
+          "balconies": 1,
+          "bathrooms": 1,
+          "facing": "West",
+          "view": "Road",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "05": {
+          "type": "1BHK",
+          "carpet_area_sqft": 480,
+          "built_up_area_sqft": 600,
+          "super_built_up_area_sqft": 750,
+          "balconies": 1,
+          "bathrooms": 1,
+          "facing": "South",
+          "view": "Garden",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "06": {
+          "type": "1BHK",
+          "carpet_area_sqft": 480,
+          "built_up_area_sqft": 600,
+          "super_built_up_area_sqft": 750,
+          "balconies": 1,
+          "bathrooms": 1,
+          "facing": "South-West",
+          "view": "Garden",
+          "corner": true,
+          "parking_slots": 1
+        }
+      }
+    },
+    {
+      "tower": "B",
+      "flat_types": [
+        "2BHK"
+      ],
+      "floors": 18,
+      "flats_per_floor": 6,
+      "lifts": {
+        "passenger": 2,
+        "service": 1
+      },
+      "description": "Family homes",
+      "layout": {
+        "01": {
+          "type": "2BHK",
+          "carpet_area_sqft": 720,
+          "built_up_area_sqft": 900,
+          "super_built_up_area_sqft": 1150,
+          "balconies": 2,
+          "bathrooms": 2,
+          "facing": "East",
+          "view": "Garden",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "02": {
+          "type": "2BHK",
+          "carpet_area_sqft": 720,
+          "built_up_area_sqft": 900,
+          "super_built_up_area_sqft": 1150,
+          "balconies": 2,
+          "bathrooms": 2,
+          "facing": "North-East",
+          "view": "Pool",
+          "corner": true,
+          "parking_slots": 1
+        },
+        "03": {
+          "type": "2BHK",
+          "carpet_area_sqft": 720,
+          "built_up_area_sqft": 900,
+          "super_built_up_area_sqft": 1150,
+          "balconies": 2,
+          "bathrooms": 2,
+          "facing": "North",
+          "view": "Road",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "04": {
+          "type": "2BHK",
+          "carpet_area_sqft": 720,
+          "built_up_area_sqft": 900,
+          "super_built_up_area_sqft": 1150,
+          "balconies": 2,
+          "bathrooms": 2,
+          "facing": "West",
+          "view": "Garden",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "05": {
+          "type": "2BHK",
+          "carpet_area_sqft": 720,
+          "built_up_area_sqft": 900,
+          "super_built_up_area_sqft": 1150,
+          "balconies": 2,
+          "bathrooms": 2,
+          "facing": "South",
+          "view": "Road",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "06": {
+          "type": "2BHK",
+          "carpet_area_sqft": 720,
+          "built_up_area_sqft": 900,
+          "super_built_up_area_sqft": 1150,
+          "balconies": 2,
+          "bathrooms": 2,
+          "facing": "South-West",
+          "view": "Pool",
+          "corner": true,
+          "parking_slots": 1
+        }
+      }
+    },
+    {
+      "tower": "C",
+      "flat_types": [
+        "3BHK",
+        "4BHK"
+      ],
+      "floors": 18,
+      "flats_per_floor": 6,
+      "lifts": {
+        "passenger": 2,
+        "service": 1
+      },
+      "description": "Premium homes facing the central lawn",
+      "layout": {
+        "01": {
+          "type": "4BHK",
+          "carpet_area_sqft": 1500,
+          "built_up_area_sqft": 1880,
+          "super_built_up_area_sqft": 2400,
+          "balconies": 4,
+          "bathrooms": 4,
+          "facing": "East",
+          "view": "Lawn",
+          "corner": true,
+          "parking_slots": 1,
+          "servant_room": true
+        },
+        "02": {
+          "type": "3BHK",
+          "carpet_area_sqft": 1050,
+          "built_up_area_sqft": 1320,
+          "super_built_up_area_sqft": 1650,
+          "balconies": 3,
+          "bathrooms": 3,
+          "facing": "North-East",
+          "view": "Pool",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "03": {
+          "type": "3BHK",
+          "carpet_area_sqft": 1050,
+          "built_up_area_sqft": 1320,
+          "super_built_up_area_sqft": 1650,
+          "balconies": 3,
+          "bathrooms": 3,
+          "facing": "North",
+          "view": "Lawn",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "04": {
+          "type": "4BHK",
+          "carpet_area_sqft": 1500,
+          "built_up_area_sqft": 1880,
+          "super_built_up_area_sqft": 2400,
+          "balconies": 4,
+          "bathrooms": 4,
+          "facing": "West",
+          "view": "Lawn",
+          "corner": true,
+          "parking_slots": 1,
+          "servant_room": true
+        },
+        "05": {
+          "type": "3BHK",
+          "carpet_area_sqft": 1050,
+          "built_up_area_sqft": 1320,
+          "super_built_up_area_sqft": 1650,
+          "balconies": 3,
+          "bathrooms": 3,
+          "facing": "South",
+          "view": "Road",
+          "corner": false,
+          "parking_slots": 1
+        },
+        "06": {
+          "type": "3BHK",
+          "carpet_area_sqft": 1050,
+          "built_up_area_sqft": 1320,
+          "super_built_up_area_sqft": 1650,
+          "balconies": 3,
+          "bathrooms": 3,
+          "facing": "South-West",
+          "view": "Pool",
+          "corner": false,
+          "parking_slots": 1
+        }
+      }
+    }
+  ]
+}

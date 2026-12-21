@@ -1,0 +1,207 @@
+[
+  {
+    "article_id": "RULE-001",
+    "title": "Monthly maintenance charges and due date",
+    "tags": [
+      "maintenance",
+      "charges",
+      "payment",
+      "due date",
+      "late fee"
+    ],
+    "content": "Maintenance is Rs 3,500 per flat per month, payable by the 10th of each month through the society app or by cheque at the society office. A late fee of Rs 100 per month is added after the 10th. Receipts are emailed within 2 working days."
+  },
+  {
+    "article_id": "RULE-002",
+    "title": "Maintenance dues and amenity bookings",
+    "tags": [
+      "dues",
+      "pending",
+      "booking",
+      "blocked",
+      "defaulter"
+    ],
+    "content": "Flats with 2 or more months of maintenance dues pending cannot book any society amenity until the dues are cleared. Existing bookings are not cancelled. Contact the society office to set up a payment plan."
+  },
+  {
+    "article_id": "RULE-003",
+    "title": "Water supply timings",
+    "tags": [
+      "water",
+      "supply",
+      "timings",
+      "tank",
+      "borewell"
+    ],
+    "content": "Water is supplied from 5:00 to 10:00 and from 17:00 to 21:00 every day. Overhead tanks are cleaned every quarter; residents are informed at least 2 days in advance and supply in that tower is stopped for about 4 hours."
+  },
+  {
+    "article_id": "RULE-004",
+    "title": "Renovation and interior work",
+    "tags": [
+      "renovation",
+      "interior",
+      "work",
+      "hours",
+      "noc",
+      "drilling",
+      "carpenter"
+    ],
+    "content": "Renovation needs a written NOC from the society office and a refundable deposit of Rs 10,000. Work is allowed Monday to Saturday from 9:00 to 13:00 and 15:00 to 18:00. No drilling or hammering on Sundays and public holidays. Debris must be removed by the contractor within 24 hours."
+  },
+  {
+    "article_id": "RULE-005",
+    "title": "Moving in and moving out",
+    "tags": [
+      "move",
+      "moving",
+      "shifting",
+      "packers",
+      "lift booking",
+      "goods lift"
+    ],
+    "content": "Inform the society office 3 days before moving. Moving is allowed from 8:00 to 20:00. The service lift is reserved for you for 4 hours; packers must use the service lift only. Tenants must submit the rental agreement and police verification before moving in."
+  },
+  {
+    "article_id": "RULE-006",
+    "title": "Parking rules",
+    "tags": [
+      "parking",
+      "car",
+      "bike",
+      "slot",
+      "visitor parking",
+      "towing"
+    ],
+    "content": "Each flat has one allotted covered parking slot. Second vehicles park in the open area on a first-come basis. Visitor parking is near Gate 2 and allowed for up to 6 hours. Vehicles parked in another resident's slot are clamped after a warning sticker. Report misuse by raising a Parking complaint."
+  },
+  {
+    "article_id": "RULE-007",
+    "title": "Pets",
+    "tags": [
+      "pet",
+      "dog",
+      "cat",
+      "leash",
+      "pets"
+    ],
+    "content": "Pets are welcome. Dogs must be on a leash in common areas and owners must clean up after them. Pets are not allowed in the swimming pool, gym or children's play area. Register your pet with the society office with its vaccination record."
+  },
+  {
+    "article_id": "RULE-008",
+    "title": "Quiet hours and noise",
+    "tags": [
+      "noise",
+      "quiet hours",
+      "music",
+      "party",
+      "loud"
+    ],
+    "content": "Quiet hours are from 22:00 to 7:00. Loud music and parties inside flats must stop by 22:00 (23:00 on Fridays, Saturdays and festival days). Report repeated disturbance by raising a Noise complaint; the facility manager speaks to the flat concerned."
+  },
+  {
+    "article_id": "RULE-009",
+    "title": "Garbage collection and segregation",
+    "tags": [
+      "garbage",
+      "waste",
+      "segregation",
+      "dustbin",
+      "recycling",
+      "housekeeping"
+    ],
+    "content": "Garbage is collected from each floor between 8:00 and 10:00. Keep wet waste (green bin) and dry waste (blue bin) separate. E-waste and old batteries go to the collection box near the society office. Unsegregated waste is not collected."
+  },
+  {
+    "article_id": "RULE-010",
+    "title": "Clubhouse hall and party lawn bookings",
+    "tags": [
+      "clubhouse",
+      "party lawn",
+      "hall",
+      "booking",
+      "party",
+      "function",
+      "event"
+    ],
+    "content": "The clubhouse hall (80 people) and party lawn (150 people) can be booked by residents up to 30 days in advance, one slot per flat per amenity per day. Fees: clubhouse hall Rs 1,500 per slot, party lawn Rs 3,000. Music must stop by 22:00 on the lawn and 23:00 in the hall. The booking flat is responsible for cleaning and any damage."
+  },
+  {
+    "article_id": "RULE-011",
+    "title": "Guest room",
+    "tags": [
+      "guest room",
+      "guests",
+      "stay",
+      "relatives",
+      "overnight"
+    ],
+    "content": "The society guest room can be booked for Rs 1,200 per night, check-in 14:00 and check-out 11:00 the next day, up to 30 days in advance. Guests must carry a photo ID and are registered at the main gate."
+  },
+  {
+    "article_id": "RULE-012",
+    "title": "Gym, swimming pool and badminton court",
+    "tags": [
+      "gym",
+      "pool",
+      "swimming",
+      "badminton",
+      "court",
+      "sports",
+      "timings"
+    ],
+    "content": "The gym is open 5:30 to 22:00. The swimming pool is open 6:00 to 9:00 and 16:00 to 20:00, closed on Mondays for cleaning. The badminton court is free for residents and can be booked in one-hour slots, one slot per flat per day. Children under 12 must be accompanied by an adult in the pool."
+  },
+  {
+    "article_id": "RULE-013",
+    "title": "Visitors, deliveries and domestic staff",
+    "tags": [
+      "visitor",
+      "delivery",
+      "guest entry",
+      "maid",
+      "driver",
+      "gate pass",
+      "security"
+    ],
+    "content": "Visitors and deliveries are approved through the society visitor app or by intercom from the main gate. Domestic staff and drivers need a staff ID card issued by the society office after police verification. Delivery staff are not allowed above the ground floor after 22:00."
+  },
+  {
+    "article_id": "RULE-014",
+    "title": "How complaints are handled and response times",
+    "tags": [
+      "complaint",
+      "sla",
+      "response time",
+      "facility manager",
+      "escalation"
+    ],
+    "content": "Complaints are handled by the facility manager. Target response times: High priority (leaks, no water, sparking, lift stuck, security) within 4 hours; Medium within 1 working day; Low within 3 working days. If a complaint is not resolved in time, it is escalated to the managing committee."
+  },
+  {
+    "article_id": "RULE-015",
+    "title": "Power backup",
+    "tags": [
+      "power",
+      "electricity",
+      "backup",
+      "dg",
+      "generator",
+      "power cut"
+    ],
+    "content": "During power cuts the diesel generator supplies lifts, common area lights, water pumps and up to 1 kW per flat. Backup starts within 2 minutes. Heavy appliances such as geysers and air conditioners do not run on backup."
+  },
+  {
+    "article_id": "RULE-016",
+    "title": "Emergencies",
+    "tags": [
+      "emergency",
+      "fire",
+      "gas",
+      "ambulance",
+      "stuck",
+      "medical"
+    ],
+    "content": "In an emergency call the main security gate on intercom 9 first; guards are trained in first aid and lift rescue. National emergency numbers: 112 (all emergencies), 101 (fire), 108 (ambulance). Fire extinguishers are next to the lifts on every floor, and the assembly point is the central lawn."
+  }
+]

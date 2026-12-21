@@ -1,0 +1,58 @@
+[
+  {
+    "amenity_id": "clubhouse_hall",
+    "name": "Clubhouse Hall",
+    "slots": [
+      "10:00-14:00",
+      "15:00-19:00",
+      "19:30-23:00"
+    ],
+    "fee": 1500,
+    "capacity": 80,
+    "service": "Clubhouse"
+  },
+  {
+    "amenity_id": "party_lawn",
+    "name": "Party Lawn",
+    "slots": [
+      "16:00-22:00"
+    ],
+    "fee": 3000,
+    "capacity": 150,
+    "service": "Clubhouse"
+  },
+  {
+    "amenity_id": "guest_room",
+    "name": "Guest Room",
+    "slots": [
+      "14:00 to 11:00 next day"
+    ],
+    "fee": 1200,
+    "capacity": 3,
+    "service": null
+  },
+  {
+    "amenity_id": "badminton_court",
+    "name": "Badminton Court",
+    "slots": [
+      "06:00-07:00",
+      "07:00-08:00",
+      "18:00-19:00",
+      "19:00-20:00",
+      "20:00-21:00"
+    ],
+    "fee": 0,
+    "capacity": 4,
+    "service": null
+  },
+  {
+    "amenity_id": "pool_deck",
+    "name": "Pool Deck",
+    "slots": [
+      "18:00-22:00"
+    ],
+    "fee": 2000,
+    "capacity": 40,
+    "service": "Swimming pool"
+  }
+]

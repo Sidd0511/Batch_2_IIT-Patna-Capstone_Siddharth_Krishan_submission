@@ -1,0 +1,102 @@
+[
+  {
+    "flat_no": "A-101",
+    "name": "Priya Sharma",
+    "tower": "A",
+    "resident_type": "Owner",
+    "members": 3,
+    "parking_slot": "P-A-101",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "A-302",
+    "name": "Rahul Mehta",
+    "tower": "A",
+    "resident_type": "Owner",
+    "members": 4,
+    "parking_slot": "P-A-302",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "A-704",
+    "name": "Sunita Reddy",
+    "tower": "A",
+    "resident_type": "Tenant",
+    "members": 2,
+    "parking_slot": "P-A-704",
+    "dues_pending": 3500,
+    "dues_months_pending": 1
+  },
+  {
+    "flat_no": "A-1102",
+    "name": "Imran Khan",
+    "tower": "A",
+    "resident_type": "Owner",
+    "members": 5,
+    "parking_slot": "P-A-1102",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "B-203",
+    "name": "Kavita Nair",
+    "tower": "B",
+    "resident_type": "Tenant",
+    "members": 2,
+    "parking_slot": "P-B-203",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "B-506",
+    "name": "Arjun Patel",
+    "tower": "B",
+    "resident_type": "Owner",
+    "members": 4,
+    "parking_slot": "P-B-506",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "B-901",
+    "name": "Deepak Joshi",
+    "tower": "B",
+    "resident_type": "Owner",
+    "members": 3,
+    "parking_slot": "P-B-901",
+    "dues_pending": 7000,
+    "dues_months_pending": 2
+  },
+  {
+    "flat_no": "B-1204",
+    "name": "Neha Gupta",
+    "tower": "B",
+    "resident_type": "Owner",
+    "members": 3,
+    "parking_slot": "P-B-1204",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "C-402",
+    "name": "Vikram Singh",
+    "tower": "C",
+    "resident_type": "Tenant",
+    "members": 1,
+    "parking_slot": "P-C-402",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  },
+  {
+    "flat_no": "C-1001",
+    "name": "Ananya Iyer",
+    "tower": "C",
+    "resident_type": "Owner",
+    "members": 4,
+    "parking_slot": "P-C-1001",
+    "dues_pending": 0,
+    "dues_months_pending": 0
+  }
+]

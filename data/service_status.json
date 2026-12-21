@@ -1,0 +1,133 @@
+[
+  {
+    "service": "Water supply - Tower A",
+    "towers": "A",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "water"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Water supply - Tower B",
+    "towers": "B",
+    "status": "Scheduled cut",
+    "message": "Scheduled water cut today from 10:00 to 14:00 IST in Tower B for overhead tank cleaning. Please store water in advance.",
+    "keywords": [
+      "water",
+      "tap",
+      "tank"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Water supply - Tower C",
+    "towers": "C",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "water"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Lift B2",
+    "towers": "B",
+    "status": "Under repair",
+    "message": "Lift B2 has a door sensor fault. The lift company technician is expected by 18:00 IST today. Please use Lift B1 meanwhile.",
+    "keywords": [
+      "lift",
+      "elevator"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Lifts in Tower A and C",
+    "towers": "A,C",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "lift",
+      "elevator"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Power backup (DG)",
+    "towers": "All",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "power",
+      "electricity",
+      "generator",
+      "backup"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Intercom - Tower C",
+    "towers": "C",
+    "status": "Degraded",
+    "message": "Intercom calls to Tower C flats are failing intermittently. Use the society visitor app to approve visitors.",
+    "keywords": [
+      "intercom"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Swimming pool",
+    "towers": "All",
+    "status": "Maintenance",
+    "message": "Closed for annual cleaning and repainting until 24 Dec 2026. The pool deck cannot be booked before 25 Dec.",
+    "keywords": [
+      "pool",
+      "swimming"
+    ],
+    "available_from": "2026-12-25",
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Gym",
+    "towers": "All",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "gym"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "Clubhouse",
+    "towers": "All",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "clubhouse",
+      "hall"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  },
+  {
+    "service": "CCTV",
+    "towers": "All",
+    "status": "Operational",
+    "message": "No known issues.",
+    "keywords": [
+      "cctv",
+      "camera"
+    ],
+    "available_from": null,
+    "updated_at": "2026-12-21T08:00:00"
+  }
+]

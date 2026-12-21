@@ -1,0 +1,162 @@
+[
+  {
+    "flat_no": "B-1204",
+    "title": "Kitchen sink leaking",
+    "description": "Water is leaking from the pipe under the kitchen sink and the cabinet floor is wet.",
+    "category": "Plumbing",
+    "priority": "High",
+    "status": "In Progress",
+    "created_at": "2026-12-18T09:20:00",
+    "resolution_notes": "Plumber visited, replacement pipe ordered."
+  },
+  {
+    "flat_no": "B-1204",
+    "title": "Corridor light not working",
+    "description": "The light outside flat B-1204 on the 12th floor has not worked for two days.",
+    "category": "Electrical",
+    "priority": "Low",
+    "status": "Resolved",
+    "created_at": "2026-12-02T19:05:00",
+    "resolution_notes": "Bulb replaced on 3 Dec."
+  },
+  {
+    "flat_no": "B-1204",
+    "title": "Car parked in my slot",
+    "description": "A white hatchback has been parked in my slot P-B-1204 since yesterday evening.",
+    "category": "Parking",
+    "priority": "Medium",
+    "status": "Open",
+    "created_at": "2026-12-20T08:40:00",
+    "resolution_notes": ""
+  },
+  {
+    "flat_no": "A-302",
+    "title": "Gym treadmill broken",
+    "description": "The second treadmill in the gym stops after a few minutes.",
+    "category": "Other",
+    "priority": "Medium",
+    "status": "In Progress",
+    "created_at": "2026-12-16T07:15:00",
+    "resolution_notes": "Vendor visit scheduled for 23 Dec."
+  },
+  {
+    "flat_no": "A-302",
+    "title": "Water seepage in bedroom wall",
+    "description": "Damp patch on the bedroom wall shared with the bathroom, getting bigger.",
+    "category": "Plumbing",
+    "priority": "Medium",
+    "status": "Open",
+    "created_at": "2026-12-19T18:30:00",
+    "resolution_notes": ""
+  },
+  {
+    "flat_no": "A-101",
+    "title": "Garbage not collected",
+    "description": "Garbage on the 1st floor of Tower A was not collected on Saturday.",
+    "category": "Housekeeping",
+    "priority": "Low",
+    "status": "Resolved",
+    "created_at": "2026-12-12T11:00:00",
+    "resolution_notes": "Staff reminded; collected the same day."
+  },
+  {
+    "flat_no": "A-704",
+    "title": "Loud music after midnight",
+    "description": "Flat above plays loud music past midnight on weekdays.",
+    "category": "Noise",
+    "priority": "Medium",
+    "status": "Open",
+    "created_at": "2026-12-17T00:30:00",
+    "resolution_notes": ""
+  },
+  {
+    "flat_no": "A-1102",
+    "title": "Main door lock jammed",
+    "description": "The main door lock is jammed and the key does not turn.",
+    "category": "Other",
+    "priority": "High",
+    "status": "Resolved",
+    "created_at": "2026-12-05T21:10:00",
+    "resolution_notes": "Carpenter fixed the lock."
+  },
+  {
+    "flat_no": "B-203",
+    "title": "Bathroom tap dripping",
+    "description": "Bathroom tap keeps dripping even when fully closed.",
+    "category": "Plumbing",
+    "priority": "Low",
+    "status": "Open",
+    "created_at": "2026-12-14T08:00:00",
+    "resolution_notes": ""
+  },
+  {
+    "flat_no": "B-506",
+    "title": "Unknown person in basement",
+    "description": "Saw an unknown person checking car doors in the B basement at night.",
+    "category": "Security",
+    "priority": "High",
+    "status": "Resolved",
+    "created_at": "2026-12-08T23:45:00",
+    "resolution_notes": "Guards increased basement rounds; CCTV footage shared with police."
+  },
+  {
+    "flat_no": "B-901",
+    "title": "Sparking in switchboard",
+    "description": "The living room switchboard sparks when the fan is switched on.",
+    "category": "Electrical",
+    "priority": "High",
+    "status": "Closed",
+    "created_at": "2026-11-28T20:00:00",
+    "resolution_notes": "Electrician replaced the switch."
+  },
+  {
+    "flat_no": "B-901",
+    "title": "Lift B2 stops between floors",
+    "description": "Lift B2 stopped between the 8th and 9th floor for a minute.",
+    "category": "Lift",
+    "priority": "High",
+    "status": "In Progress",
+    "created_at": "2026-12-20T09:10:00",
+    "resolution_notes": "Lift company informed; sensor fault found."
+  },
+  {
+    "flat_no": "C-402",
+    "title": "Intercom not ringing",
+    "description": "Intercom in my flat does not ring when the gate calls.",
+    "category": "Other",
+    "priority": "Medium",
+    "status": "Open",
+    "created_at": "2026-12-19T13:00:00",
+    "resolution_notes": ""
+  },
+  {
+    "flat_no": "C-1001",
+    "title": "Pigeon net torn",
+    "description": "The pigeon net on the balcony is torn and pigeons are getting in.",
+    "category": "Other",
+    "priority": "Low",
+    "status": "Open",
+    "created_at": "2026-12-11T10:30:00",
+    "resolution_notes": ""
+  },
+  {
+    "flat_no": "C-1001",
+    "title": "Stairwell lights flickering",
+    "description": "Stairwell lights between floors 9 and 10 in Tower C keep flickering.",
+    "category": "Electrical",
+    "priority": "Medium",
+    "status": "Resolved",
+    "created_at": "2026-12-01T19:40:00",
+    "resolution_notes": "Faulty tube light replaced."
+  },
+  {
+    "flat_no": "A-302",
+    "title": "Visitor parking misuse",
+    "description": "A resident's second car is parked in visitor parking every day.",
+    "category": "Parking",
+    "priority": "Low",
+    "status": "Closed",
+    "created_at": "2026-11-25T09:00:00",
+    "resolution_notes": "Warning sticker issued."
+  }
+]
