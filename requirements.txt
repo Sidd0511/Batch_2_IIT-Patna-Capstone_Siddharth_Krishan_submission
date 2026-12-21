@@ -1,0 +1,12 @@
+langgraph>=1.2,<2
+langchain>=1.4,<2
+langchain-core>=1.7,<2
+langchain-google-genai>=4.4,<5
+langchain-openai>=1.7,<2
+langchain-ollama>=1.1,<2
+langsmith>=0.14
+rank-bm25>=0.2.2
+streamlit>=1.50
+python-dotenv>=1.0
+pydantic>=2.7
+pytest>=8.0
