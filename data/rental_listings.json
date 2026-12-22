@@ -1,0 +1,134 @@
+[
+  {
+    "flat_no": "A-303",
+    "rent_per_month": 10000,
+    "security_deposit": 20000,
+    "available_from": "2027-01-01",
+    "furnishing": "Furnished",
+    "tenant_preference": "Any",
+    "pets_allowed": false,
+    "listed_on": "2026-12-12",
+    "status": "Available"
+  },
+  {
+    "flat_no": "A-904",
+    "rent_per_month": 11000,
+    "security_deposit": 22000,
+    "available_from": "2026-12-26",
+    "furnishing": "Semi-furnished",
+    "tenant_preference": "Any",
+    "pets_allowed": true,
+    "listed_on": "2026-12-08",
+    "status": "Available"
+  },
+  {
+    "flat_no": "A-502",
+    "rent_per_month": 16500,
+    "security_deposit": 33000,
+    "available_from": "2027-01-10",
+    "furnishing": "Semi-furnished",
+    "tenant_preference": "Any",
+    "pets_allowed": false,
+    "listed_on": "2026-12-15",
+    "status": "Available"
+  },
+  {
+    "flat_no": "A-1206",
+    "rent_per_month": 17000,
+    "security_deposit": 34000,
+    "available_from": "2027-01-01",
+    "furnishing": "Unfurnished",
+    "tenant_preference": "Family",
+    "pets_allowed": true,
+    "listed_on": "2026-12-05",
+    "status": "Available"
+  },
+  {
+    "flat_no": "B-1502",
+    "rent_per_month": 26000,
+    "security_deposit": 52000,
+    "available_from": "2027-01-01",
+    "furnishing": "Semi-furnished",
+    "tenant_preference": "Family",
+    "pets_allowed": true,
+    "listed_on": "2026-12-10",
+    "status": "Available"
+  },
+  {
+    "flat_no": "B-703",
+    "rent_per_month": 21000,
+    "security_deposit": 42000,
+    "available_from": "2026-12-28",
+    "furnishing": "Unfurnished",
+    "tenant_preference": "Any",
+    "pets_allowed": false,
+    "listed_on": "2026-12-01",
+    "status": "Available"
+  },
+  {
+    "flat_no": "B-1101",
+    "rent_per_month": 23000,
+    "security_deposit": 46000,
+    "available_from": "2027-01-15",
+    "furnishing": "Furnished",
+    "tenant_preference": "Family",
+    "pets_allowed": false,
+    "listed_on": "2026-12-14",
+    "status": "Available"
+  },
+  {
+    "flat_no": "B-1606",
+    "rent_per_month": 25500,
+    "security_deposit": 51000,
+    "available_from": "2027-02-01",
+    "furnishing": "Semi-furnished",
+    "tenant_preference": "Any",
+    "pets_allowed": true,
+    "listed_on": "2026-12-18",
+    "status": "Available"
+  },
+  {
+    "flat_no": "B-305",
+    "rent_per_month": 20000,
+    "security_deposit": 40000,
+    "available_from": "2026-11-15",
+    "furnishing": "Unfurnished",
+    "tenant_preference": "Any",
+    "pets_allowed": false,
+    "listed_on": "2026-10-20",
+    "status": "Let out"
+  },
+  {
+    "flat_no": "C-302",
+    "rent_per_month": 34000,
+    "security_deposit": 68000,
+    "available_from": "2027-01-05",
+    "furnishing": "Semi-furnished",
+    "tenant_preference": "Family",
+    "pets_allowed": true,
+    "listed_on": "2026-12-11",
+    "status": "Available"
+  },
+  {
+    "flat_no": "C-805",
+    "rent_per_month": 30000,
+    "security_deposit": 60000,
+    "available_from": "2026-12-30",
+    "furnishing": "Unfurnished",
+    "tenant_preference": "Family",
+    "pets_allowed": false,
+    "listed_on": "2026-12-02",
+    "status": "Available"
+  },
+  {
+    "flat_no": "C-1504",
+    "rent_per_month": 52000,
+    "security_deposit": 156000,
+    "available_from": "2027-01-01",
+    "furnishing": "Furnished",
+    "tenant_preference": "Family",
+    "pets_allowed": true,
+    "listed_on": "2026-12-16",
+    "status": "Available"
+  }
+]

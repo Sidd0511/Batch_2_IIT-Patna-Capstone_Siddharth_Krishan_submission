@@ -4,7 +4,7 @@
     "name": "Priya Sharma",
     "tower": "A",
     "resident_type": "Owner",
-    "members": 3,
+    "members": 2,
     "parking_slot": "P-A-101",
     "dues_pending": 0,
     "dues_months_pending": 0
@@ -14,7 +14,7 @@
     "name": "Rahul Mehta",
     "tower": "A",
     "resident_type": "Owner",
-    "members": 4,
+    "members": 2,
     "parking_slot": "P-A-302",
     "dues_pending": 0,
     "dues_months_pending": 0
@@ -24,7 +24,7 @@
     "name": "Sunita Reddy",
     "tower": "A",
     "resident_type": "Tenant",
-    "members": 2,
+    "members": 1,
     "parking_slot": "P-A-704",
     "dues_pending": 3500,
     "dues_months_pending": 1
@@ -34,7 +34,7 @@
     "name": "Imran Khan",
     "tower": "A",
     "resident_type": "Owner",
-    "members": 5,
+    "members": 2,
     "parking_slot": "P-A-1102",
     "dues_pending": 0,
     "dues_months_pending": 0

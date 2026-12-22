@@ -43,3 +43,8 @@ OPEN_STATUSES = ["Open", "In Progress"]
 # Amenity booking rules (see RULE-002 and RULE-010 in data/knowledge_base.json)
 BOOKING_WINDOW_DAYS = 30      # how far ahead a flat can book
 DUES_BLOCK_MONTHS = 2         # flats with this many months of dues pending cannot book
+
+# Flats and rental listings (see data/towers.json and data/rental_listings.json)
+FLAT_TYPES = ["Studio", "1BHK", "2BHK", "3BHK", "4BHK"]
+FURNISHING_OPTIONS = ["Unfurnished", "Semi-furnished", "Furnished"]
+TENANT_PREFERENCES = ["Any", "Family"]
