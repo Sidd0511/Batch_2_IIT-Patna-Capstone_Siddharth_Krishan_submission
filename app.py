@@ -1,4 +1,4 @@
-# Streamlit chat UI for Society Sahayak, the resident assistant of a housing society.
+# Streamlit chat UI for ResiDesk, the resident assistant of a housing society.
 # Run with: streamlit run app.py
 #
 # How a session works:
@@ -21,13 +21,13 @@ import config
 from agent.graph import build_graph, create_backup_llm, create_llm, create_small_llm
 from tools import AMENITIES, TOWERS, get_flat_details, get_resident, now_ist, setup_database
 
-st.set_page_config(page_title="Society Sahayak", page_icon="🏢", layout="centered")
-st.title("🏢 Society Sahayak")
+st.set_page_config(page_title="ResiDesk", page_icon="🏢", layout="centered")
+st.title("🏢 ResiDesk")
 st.caption(f"Resident assistant for {config.SOCIETY_NAME}")
 setup_database()
 
 # The first message of every conversation
-GREETING = """Namaste! I'm **Society Sahayak**, your society's assistant. I can help you:
+GREETING = """Namaste! I'm **ResiDesk**, your society's assistant. I can help you:
 
 - answer questions about society rules (maintenance, parking, pets, renovation, water timings ...)
 - check if water, lifts, power backup or other services have a problem right now
@@ -61,8 +61,8 @@ def show_flat_details(listing):
     deposit = listing.get("security_deposit")
     left.markdown(f"**Deposit:** {'Rs ' + format(deposit, ',') if deposit is not None else 'Not specified'}")
     left.markdown(f"**Available from:** {listing['available_from']}")
-    left.markdown(f"**Furnishing:** {listing['furnishing']}")
-    left.markdown(f"**Tenants:** {listing['tenant_preference']}")
+    left.markdown(f"**Furnishing:** {listing['furnishing'] or 'Not specified'}")
+    left.markdown(f"**Tenants:** {listing['tenant_preference'] or 'Not specified'}")
     pets = listing.get("pets_allowed")
     left.markdown(f"**Pets:** {'Not specified' if pets is None else ('Allowed' if pets else 'Not allowed')}")
     right.markdown(f"**Carpet area:** {listing['carpet_area_sqft']} sq ft")
@@ -163,8 +163,8 @@ def run_graph(graph_input):
     settings = {"configurable": {"thread_id": thread_id},
                 "run_id": run_id,
                 # These name and tag each run in LangSmith, so one conversation is easy to find
-                "run_name": "Society Sahayak turn",
-                "tags": ["society-sahayak", f"conversation:{thread_id}"],
+                "run_name": "ResiDesk turn",
+                "tags": ["residesk", f"conversation:{thread_id}"],
                 "metadata": {"conversation_id": thread_id}}
     try:
         with st.spinner("Thinking..."):
@@ -279,7 +279,7 @@ for number, item in enumerate(st.session_state.history):
                         with st.container(border=True):
                             info, button = st.columns([3, 1])
                             info.markdown(f"**{listing['flat_no']}** · {listing['type']} · **Rs {listing['rent_per_month']:,}**/month  \n"
-                                          f"{listing['furnishing']} · available {listing['available_from']} · {listing['view']} view")
+                                          f"{listing['furnishing'] or 'Furnishing not specified'} · available {listing['available_from']} · {listing['view']} view")
                             if button.button("View details", key=f"view-{number}-{tab_type}-{listing['listing_id']}"):
                                 show_flat_details(listing)
         if item.get("details"):
@@ -376,10 +376,13 @@ if pending and pending["type"] == "confirm_listing":
             deposit = st.number_input("Security deposit (Rs, optional: 0 = not specified)", min_value=0,
                                       value=int(listing["security_deposit"] or 0), step=1000)
             available_from = st.date_input("Available from", date.fromisoformat(listing["available_from"]))
-            furnishing = st.selectbox("Furnishing", config.FURNISHING_OPTIONS,
-                                      index=config.FURNISHING_OPTIONS.index(listing["furnishing"]))
-            preference = st.selectbox("Tenant preference", config.TENANT_PREFERENCES,
-                                      index=config.TENANT_PREFERENCES.index(listing["tenant_preference"]))
+            # Optional fields: "Not specified" is saved as empty
+            furnishing_choices = ["Not specified"] + config.FURNISHING_OPTIONS
+            furnishing = st.selectbox("Furnishing (optional)", furnishing_choices,
+                                      index=furnishing_choices.index(listing["furnishing"] or "Not specified"))
+            preference_choices = ["Not specified"] + config.TENANT_PREFERENCES
+            preference = st.selectbox("Tenant preference (optional)", preference_choices,
+                                      index=preference_choices.index(listing["tenant_preference"] or "Not specified"))
             pets_choices = ["Not specified", "Allowed", "Not allowed"]
             pets_now = "Not specified" if listing["pets_allowed"] is None else ("Allowed" if listing["pets_allowed"] else "Not allowed")
             pets = st.selectbox("Pets (optional)", pets_choices, index=pets_choices.index(pets_now))
@@ -392,7 +395,8 @@ if pending and pending["type"] == "confirm_listing":
             st.rerun()
         if edited:
             new_listing = {"rent_per_month": int(rent), "available_from": available_from.isoformat(),
-                           "furnishing": furnishing, "tenant_preference": preference,
+                           "furnishing": None if furnishing == "Not specified" else furnishing,
+                           "tenant_preference": None if preference == "Not specified" else preference,
                            "security_deposit": int(deposit) if deposit else None,
                            "pets_allowed": None if pets == "Not specified" else pets == "Allowed"}
             run_graph(Command(resume={"action": "edit", "listing": new_listing}))

@@ -76,12 +76,12 @@ class SearchFlatsForRent(BaseModel):
 
 class ListMyFlatForRent(BaseModel):
     """List the signed-in owner's own flat for rent on the society notice board. Only use this when
-    the owner asked to list their flat and gave the rent, available-from date, furnishing and tenant
-    preference. The owner approves the listing on a card."""
+    the owner asked to list their flat and gave the rent and available-from date. Everything else is
+    optional. The owner approves the listing on a card."""
     rent_per_month: int = Field(description="Monthly rent in rupees.")
     available_from: str = Field(description="Date the flat is available, format YYYY-MM-DD.")
-    furnishing: Literal["Unfurnished", "Semi-furnished", "Furnished"]
-    tenant_preference: Literal["Any", "Family"]
+    furnishing: Optional[Literal["Unfurnished", "Semi-furnished", "Furnished"]] = Field(default=None, description="Optional. Leave empty if the owner did not say.")
+    tenant_preference: Optional[Literal["Any", "Family"]] = Field(default=None, description="Optional. Leave empty if the owner did not say.")
     security_deposit: Optional[int] = Field(default=None, description="Optional deposit in rupees. Leave empty if the owner did not say.")
     pets_allowed: Optional[bool] = Field(default=None, description="Optional. Leave empty if the owner did not say.")
 

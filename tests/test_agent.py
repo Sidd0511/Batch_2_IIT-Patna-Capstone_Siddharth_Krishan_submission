@@ -334,3 +334,13 @@ def test_tenant_cannot_list_and_no_card_is_shown():
     app = build_graph(FakeLLM([listing_call(), AIMessage(content="Only the owner can list.")]))
     state = chat(app, "rent out this flat", flat_no="C-402")
     assert "__interrupt__" not in state and "Only the owner" in state["messages"][-2].content
+
+
+def test_listing_with_only_rent_and_date_reaches_the_card():
+    app = build_graph(FakeLLM([tool_call("ListMyFlatForRent", rent_per_month=22000, available_from=days_from_today(5)),
+                               AIMessage(content="Listed.")]))
+    state = chat(app, "rent out my flat for 22000 from next week")
+    card = state["__interrupt__"][0].value["listing"]
+    assert card["furnishing"] is None and card["tenant_preference"] is None
+    state = answer_card(app, {"action": "approve"})
+    assert '"RNT-' in state["messages"][-2].content

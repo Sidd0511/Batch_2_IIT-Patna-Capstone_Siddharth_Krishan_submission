@@ -430,9 +430,9 @@ def search_rentals(flat_type="any", tower="", db_path=None):
 # ---------------------------------------------------------------------------
 # Tool 12: check a new rental listing (before the approval card, and again when saving).
 # Only society-side checks. The flat is always the signed-in owner's own flat.
-# Deposit and pets are optional (None = not specified).
+# Only rent and available-from are required; the rest is optional (None = not specified).
 # ---------------------------------------------------------------------------
-def check_rental_listing(flat_no, rent_per_month, available_from, furnishing, tenant_preference,
+def check_rental_listing(flat_no, rent_per_month, available_from, furnishing=None, tenant_preference=None,
                          security_deposit=None, pets_allowed=None, db_path=None):
     resident = RESIDENTS.get(flat_no)
     if not resident:
@@ -449,9 +449,9 @@ def check_rental_listing(flat_no, rent_per_month, available_from, furnishing, te
         day = date.fromisoformat(available_from)
     except ValueError:
         return {"status": "invalid", "message": "The available-from date must be in the format YYYY-MM-DD."}
-    if furnishing not in config.FURNISHING_OPTIONS:
+    if furnishing is not None and furnishing not in config.FURNISHING_OPTIONS:
         return {"status": "invalid", "message": f"Furnishing must be one of {config.FURNISHING_OPTIONS}."}
-    if tenant_preference not in config.TENANT_PREFERENCES:
+    if tenant_preference is not None and tenant_preference not in config.TENANT_PREFERENCES:
         return {"status": "invalid", "message": f"Tenant preference must be one of {config.TENANT_PREFERENCES}."}
     # Rule: one active listing per flat
     conn = sqlite3.connect(db_path or config.DB_PATH)
@@ -472,7 +472,7 @@ def check_rental_listing(flat_no, rent_per_month, available_from, furnishing, te
 # ---------------------------------------------------------------------------
 # Tool 13: save a new rental listing (the checks run again first)
 # ---------------------------------------------------------------------------
-def create_rental_listing(flat_no, rent_per_month, available_from, furnishing, tenant_preference,
+def create_rental_listing(flat_no, rent_per_month, available_from, furnishing=None, tenant_preference=None,
                           security_deposit=None, pets_allowed=None, db_path=None):
     checked = check_rental_listing(flat_no, rent_per_month, available_from, furnishing, tenant_preference,
                                    security_deposit, pets_allowed, db_path)

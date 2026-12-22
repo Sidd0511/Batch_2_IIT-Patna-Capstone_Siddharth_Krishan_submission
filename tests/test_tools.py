@@ -153,3 +153,9 @@ def test_listing_basic_checks(db):
     assert "Rent must be" in tools.check_rental_listing("A-101", 0, "2027-01-10", "Furnished", "Any", db_path=db)["message"]
     assert "negative" in tools.check_rental_listing("A-101", 15000, "2027-01-10", "Furnished", "Any", -1, db_path=db)["message"]
     assert "Furnishing" in tools.check_rental_listing("A-101", 15000, "2027-01-10", "Fully", "Any", db_path=db)["message"]
+
+
+def test_listing_needs_only_rent_and_date(db):
+    result = tools.create_rental_listing("A-101", 15000, "2027-01-10", db_path=db)
+    assert result["status"] == "ok"
+    assert result["listing"]["furnishing"] is None and result["listing"]["tenant_preference"] is None
