@@ -8,8 +8,8 @@
 #             ^  |
 #             |  asked for tools
 #             |  v
-#           tool nodes (rules, status, resident, complaints, raise complaint,
-#                       availability, book amenity, account)
+#           tool nodes (rules, status, resident, complaints, raise complaint, availability,
+#                       book amenity, account, flat details, rentals, list flat)
 import json
 import urllib.request
 from datetime import datetime
@@ -26,7 +26,8 @@ from langgraph.types import Command
 import config
 from agent.guardrails import guard_node
 from agent.nodes import (TOOL_NODES, account_node, availability_node, book_amenity_node, complaints_node,
-                         knowledge_node, raise_complaint_node, resident_node, status_node)
+                         flat_details_node, knowledge_node, list_flat_node, raise_complaint_node, rentals_node,
+                         resident_node, status_node)
 from agent.prompts import SYSTEM_PROMPT
 from agent.router import router_node
 from agent.schemas import TOOL_CLASSES
@@ -195,6 +196,9 @@ def build_graph(llm, small_llm=None, small_name=None):
     graph.add_node("availability_node", availability_node)
     graph.add_node("book_amenity_node", book_amenity_node)
     graph.add_node("account_node", account_node)
+    graph.add_node("flat_details_node", flat_details_node)
+    graph.add_node("rentals_node", rentals_node)
+    graph.add_node("list_flat_node", list_flat_node)
 
     # Every turn starts at the guard; only allowed messages reach the router and the agent
     graph.add_edge(START, "guard")
@@ -226,7 +230,7 @@ if __name__ == "__main__":
         # The graph paused for the confirmation card: ask in the terminal
         while state.get("__interrupt__"):
             card = state["__interrupt__"][0].value
-            print("Please confirm:", card.get("complaint") or card.get("booking"))
+            print("Please confirm:", card.get("complaint") or card.get("booking") or card.get("listing"))
             answer = input("Approve? (y/n): ").strip().lower()
             decision = {"action": "approve"} if answer == "y" else {"action": "cancel"}
             state = app.invoke(Command(resume=decision), settings)

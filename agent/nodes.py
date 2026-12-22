@@ -7,10 +7,11 @@ from langchain_core.messages import ToolMessage
 from langgraph.types import interrupt
 from pydantic import ValidationError
 
-from agent.schemas import BookAmenity, RaiseComplaint
+from agent.schemas import BookAmenity, ListMyFlatForRent, RaiseComplaint
 from agent.triage import triage
-from tools import (check_amenity_availability, check_booking, check_service_status, create_booking,
-                   create_complaint, get_resident, lookup_account, lookup_complaints, search_society_rules)
+from tools import (check_amenity_availability, check_booking, check_rental_listing, check_service_status,
+                   create_booking, create_complaint, create_rental_listing, get_flat_details, get_resident,
+                   lookup_account, lookup_complaints, search_rentals, search_society_rules)
 
 NO_RESIDENT = {"status": "invalid", "message": "No signed-in resident. Ask for the flat number first."}
 
@@ -202,6 +203,73 @@ def book_amenity_node(state):
     return {"messages": results}
 
 
+def flat_details_node(state):
+    results = []
+    for call in state["messages"][-1].tool_calls:
+        if call["name"] == "GetFlatDetails":
+            result = get_flat_details(call["args"].get("flat_no", ""))
+            results.append(ToolMessage(content=json.dumps(result), tool_call_id=call["id"], name=call["name"]))
+    return {"messages": results}
+
+
+def rentals_node(state):
+    results = []
+    for call in state["messages"][-1].tool_calls:
+        if call["name"] == "SearchFlatsForRent":
+            result = search_rentals(call["args"].get("flat_type", "any"), call["args"].get("tower", ""))
+            results.append(ToolMessage(content=json.dumps(result), tool_call_id=call["id"], name=call["name"]))
+    return {"messages": results}
+
+
+# Listing the owner's flat for rent, in four steps:
+#   1. a signed-in resident is needed; the flat is always theirs (from state, never from the LLM)
+#   2. the LLM's arguments are checked with the ListMyFlatForRent class
+#   3. the society checks run: owner only, not already listed, rent above 0 (check_rental_listing)
+#   4. the graph pauses and the owner approves, edits or cancels; create_rental_listing checks again
+def list_flat_node(state):
+    results = []
+    resident = state.get("resident")
+    for call in state["messages"][-1].tool_calls:
+        if call["name"] != "ListMyFlatForRent":
+            continue
+        if not resident:
+            results.append(ToolMessage(content=json.dumps(NO_RESIDENT), tool_call_id=call["id"], name=call["name"]))
+            continue
+        try:
+            args = ListMyFlatForRent(**call["args"])
+        except ValidationError:
+            result = {"status": "invalid", "message": "Rent, available-from date, furnishing or tenant preference is missing or wrong. Ask the owner."}
+            results.append(ToolMessage(content=json.dumps(result), tool_call_id=call["id"], name=call["name"]))
+            continue
+
+        checked = check_rental_listing(resident["flat_no"], args.rent_per_month, args.available_from, args.furnishing,
+                                       args.tenant_preference, args.security_deposit, args.pets_allowed)
+        if checked["status"] != "ok":
+            results.append(ToolMessage(content=json.dumps(checked), tool_call_id=call["id"], name=call["name"]))
+            continue
+
+        # Pause and ask the owner. The UI sends back {"action": "approve"},
+        # {"action": "edit", "listing": {...}} or {"action": "cancel"}.
+        decision = interrupt({"type": "confirm_listing", "flat_no": resident["flat_no"], "listing": checked["listing"]})
+
+        if decision.get("action") == "cancel":
+            result = {"status": "cancelled_by_user", "message": "The owner cancelled. The flat was not listed."}
+        elif decision.get("action") == "edit":
+            # Edited values are checked again with the same class
+            try:
+                edited = ListMyFlatForRent(**decision.get("listing", {}))
+                result = create_rental_listing(resident["flat_no"], edited.rent_per_month, edited.available_from,
+                                               edited.furnishing, edited.tenant_preference, edited.security_deposit,
+                                               edited.pets_allowed)
+            except ValidationError:
+                result = {"status": "invalid", "message": "The edited listing had a missing or wrong field. Nothing was listed."}
+        else:
+            result = create_rental_listing(resident["flat_no"], args.rent_per_month, args.available_from, args.furnishing,
+                                           args.tenant_preference, args.security_deposit, args.pets_allowed)
+        results.append(ToolMessage(content=json.dumps(result), tool_call_id=call["id"], name=call["name"]))
+    return {"messages": results}
+
+
 # Which node runs which tool
 TOOL_NODES = {
     "SearchSocietyRules": "knowledge_node",
@@ -212,4 +280,7 @@ TOOL_NODES = {
     "CheckAmenityAvailability": "availability_node",
     "BookAmenity": "book_amenity_node",
     "LookupMyAccount": "account_node",
+    "GetFlatDetails": "flat_details_node",
+    "SearchFlatsForRent": "rentals_node",
+    "ListMyFlatForRent": "list_flat_node",
 }

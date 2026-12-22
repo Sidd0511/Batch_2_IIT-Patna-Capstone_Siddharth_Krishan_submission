@@ -1,7 +1,7 @@
 # Tool definitions shown to the LLM. The class name is the tool name, the docstring
 # tells the LLM when to use it, and the fields are the arguments it must fill in.
 # The same classes are used to check the arguments the LLM sends back.
-from typing import Literal
+from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -60,6 +60,33 @@ class LookupMyAccount(BaseModel):
     """Show the signed-in resident's maintenance dues and upcoming amenity bookings."""
 
 
+class GetFlatDetails(BaseModel):
+    """Show the layout of any flat in the society: type, carpet, built-up and super built-up area,
+    facing, view, balconies, bathrooms, parking, and whether it is listed for rent.
+    It never says who lives in the flat."""
+    flat_no: str = Field(description="The flat number, e.g. B-1502.")
+
+
+class SearchFlatsForRent(BaseModel):
+    """Show flats listed for rent on the society notice board, with their details.
+    If the resident has not said which flat type they want, ask first: Studio, 1BHK, 2BHK, 3BHK, 4BHK or any."""
+    flat_type: Literal["any", "Studio", "1BHK", "2BHK", "3BHK", "4BHK"]
+    tower: str = Field(default="", description="Optional tower letter A, B or C. Empty for all towers.")
+
+
+class ListMyFlatForRent(BaseModel):
+    """List the signed-in owner's own flat for rent on the society notice board. Only use this when
+    the owner asked to list their flat and gave the rent, available-from date, furnishing and tenant
+    preference. The owner approves the listing on a card."""
+    rent_per_month: int = Field(description="Monthly rent in rupees.")
+    available_from: str = Field(description="Date the flat is available, format YYYY-MM-DD.")
+    furnishing: Literal["Unfurnished", "Semi-furnished", "Furnished"]
+    tenant_preference: Literal["Any", "Family"]
+    security_deposit: Optional[int] = Field(default=None, description="Optional deposit in rupees. Leave empty if the owner did not say.")
+    pets_allowed: Optional[bool] = Field(default=None, description="Optional. Leave empty if the owner did not say.")
+
+
 # All tools, in the form the LLM needs them
 TOOL_CLASSES = [SearchSocietyRules, CheckServiceStatus, VerifyResident, LookupComplaints, RaiseComplaint,
-                CheckAmenityAvailability, BookAmenity, LookupMyAccount]
+                CheckAmenityAvailability, BookAmenity, LookupMyAccount, GetFlatDetails, SearchFlatsForRent,
+                ListMyFlatForRent]

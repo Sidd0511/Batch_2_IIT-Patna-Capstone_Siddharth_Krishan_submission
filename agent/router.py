@@ -1,10 +1,11 @@
 # Model routing: picks the small or the large model for each turn with simple rules.
 # Easy messages (greetings, short questions) go to the small free model.
-# Complaints, bookings and account questions, or long and detailed messages, go to the
+# Complaints, bookings, rentals and account questions, or long and detailed messages, go to the
 # large model, because creating records must fill in structured fields correctly.
 
 # Words that mean the resident wants to create or look up records
-RECORD_WORDS = ["complain", "raise", "book", "reserve", "slot", "my complaints", "dues", "escalate"]
+RECORD_WORDS = ["complain", "raise", "book", "reserve", "slot", "my complaints", "dues", "escalate",
+                "rent", "let out", "list my flat"]
 
 # Messages longer than this are treated as complex
 LONG_MESSAGE = 200
